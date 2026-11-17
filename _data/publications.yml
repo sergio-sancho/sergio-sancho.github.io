@@ -31,6 +31,7 @@
   links:
     - { text: "project", url: "https://studios.disneyresearch.com/2026/07/01/neural-render-proxies-for-interactive-and-differentiable-lighting/" }
     - { text: "paper", url: "https://studios.disneyresearch.com/app/uploads/2026/06/Neural-Render-Proxies-for-Interactive-and-Differentiable-Lighting-Paper.pdf" }
+    - { text: "arXiv", url: "https://arxiv.org/abs/2611.17185v1" }
     - { text: "supplemental", url: "https://studios.disneyresearch.com/app/uploads/2026/06/Neural-Render-Proxies-for-Interactive-and-Differentiable-Lighting-Supplemental-Material.pdf.pdf" }
     - { text: "video", url: "https://www.youtube.com/watch?v=jgD5w3RM0k4" }
 
