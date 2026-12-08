@@ -148,6 +148,7 @@ section { margin-top: 44px; }
 .thumb.is-playing .thumb-anim { opacity: 1; }
 .entry-body { flex: 1 1 0; min-width: 0; }
 .entry-title { font-size: 17px; font-weight: 700; line-height: 1.3; }
+.entry-title-link, .entry-title-link:hover, .entry-title-link:focus { color: inherit; }
 .authors { color: #6b7280; font-size: 14px; }
 .authors a { color: inherit; }
 .authors a:hover { color: $accent; }

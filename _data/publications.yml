@@ -1,6 +1,7 @@
 # Add a publication by appending an entry here — no HTML editing needed.
 # Fields:
 #   title     (required)
+#   url       optional project page; makes the title and thumbnail clickable
 #   image     filename in assets/images/   (use EITHER image OR video)
 #   video     filename in assets/images/   (mp4, autoplays muted/looping)
 #   authors   list of { name, url?, me? }  — set me: true for Sergio (bolded)
@@ -11,17 +12,18 @@
 #   writeup   optional { slug: <_projects filename without .md> } -> adds a write-up link
 
 - title: "Neural Render Proxies for Interactive and Differentiable Lighting"
+  url: "https://sergio-sancho.github.io/neural-render-proxies/"
   image: 2026_nrp.jpg
   hover: 2026_nrp.mp4
   authors:
     - { name: "Sergio Sancho", me: true }
     - { name: "Alexander Rath", url: "https://graphics.cg.uni-saarland.de/people/rath.html" }
-    - { name: "Marco Manzi" }
+    - { name: "Marco Manzi", url: "https://studios.disneyresearch.com/people/marco-manzi/" }
     - { name: "Pascal Chang", url: "https://pascalchang87.github.io/" }
     - { name: "Amit Bermano", url: "https://www.cs.tau.ac.il/~amberman/" }
     - { name: "Derek Nowrouzezahrai", url: "https://mila.quebec/en/directory/derek-nowrouzezahrai" }
     - { name: "Markus Gross", url: "https://cgl.ethz.ch/people/grossm/" }
-    - { name: "Marios Papas" }
+    - { name: "Marios Papas", url: "https://studios.disneyresearch.com/people/marios-papas/" }
   venue: "EGSR"
   year: 2026
   abstract: >
@@ -29,11 +31,12 @@
     algorithm to enable interactive relighting and art-directed light edits of
     complex production scenes.
   links:
-    - { text: "project", url: "https://studios.disneyresearch.com/2026/07/01/neural-render-proxies-for-interactive-and-differentiable-lighting/" }
+    - { text: "project", url: "https://sergio-sancho.github.io/neural-render-proxies/" }
     - { text: "paper", url: "https://studios.disneyresearch.com/app/uploads/2026/06/Neural-Render-Proxies-for-Interactive-and-Differentiable-Lighting-Paper.pdf" }
     - { text: "arXiv", url: "https://arxiv.org/abs/2611.17185v1" }
     - { text: "supplemental", url: "https://studios.disneyresearch.com/app/uploads/2026/06/Neural-Render-Proxies-for-Interactive-and-Differentiable-Lighting-Supplemental-Material.pdf.pdf" }
     - { text: "video", url: "https://www.youtube.com/watch?v=jgD5w3RM0k4" }
+    - { text: "demo", url: "https://sergio-sancho.github.io/neural-render-proxies/demo/" }
 
 - title: "LookingGlass: Generative Anamorphoses via Laplacian Pyramid Warping"
   image: 2025_lookingglass.jpg

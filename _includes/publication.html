@@ -3,10 +3,13 @@ Renders one publication card. Expects `include.pub`.
 {%- endcomment -%}
 <div class="entry">
   <div class="entry-media">
+    {% if include.pub.url %}<a class="thumb-link" href="{{ include.pub.url }}">{% endif -%}
     {% include thumb.html image=include.pub.image video=include.pub.video hover=include.pub.hover alt=include.pub.title %}
+    {%- if include.pub.url %}</a>{% endif %}
   </div>
   <div class="entry-body">
-    <span class="entry-title">{{ include.pub.title }}</span><br>
+    {% if include.pub.url %}<a class="entry-title-link" href="{{ include.pub.url }}"><span class="entry-title">{{ include.pub.title }}</span></a>
+    {%- else %}<span class="entry-title">{{ include.pub.title }}</span>{% endif %}<br>
     <span class="authors">
       {%- for a in include.pub.authors -%}
         {%- if a.me %}<strong>{{ a.name }}</strong>{% elsif a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif -%}
