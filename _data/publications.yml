@@ -39,6 +39,7 @@
     - { text: "demo", url: "https://sergio-sancho.github.io/neural-render-proxies/demo/" }
 
 - title: "LookingGlass: Generative Anamorphoses via Laplacian Pyramid Warping"
+  url: "https://lookingglass-lpw.github.io/"
   image: 2025_lookingglass.jpg
   hover: 2025_lookingglass.mp4
   authors:
