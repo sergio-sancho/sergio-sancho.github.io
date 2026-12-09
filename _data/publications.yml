@@ -45,9 +45,9 @@
   authors:
     - { name: "Pascal Chang", url: "https://pascalchang87.github.io/" }
     - { name: "Sergio Sancho", me: true }
-    - { name: "Jingwei Tang" }
+    - { name: "Jingwei Tang", url: "https://studios.disneyresearch.com/people/jingwei-tang/" }
     - { name: "Markus Gross", url: "https://cgl.ethz.ch/people/grossm/" }
-    - { name: "Vinicius Azevedo" }
+    - { name: "Vinicius Azevedo", url: "https://studios.disneyresearch.com/people/vinicius-da-costa-de-azevedo/" }
   venues:
     - name: "CVPR"
       year: 2025
@@ -67,13 +67,14 @@
     - { text: "SIGGRAPH ET", url: "https://dl.acm.org/doi/10.1145/3721257.3734031" }
 
 - title: "The Impulse Particle-In-Cell Method"
+  url: "https://sergio-sancho.github.io/impulse-particle-in-cell/"
   image: 2024_ipic.jpg
   hover: 2024_ipic.mp4
   authors:
     - { name: "Sergio Sancho", me: true }
-    - { name: "Jingwei Tang" }
+    - { name: "Jingwei Tang", url: "https://studios.disneyresearch.com/people/jingwei-tang/" }
     - { name: "Christopher Batty", url: "https://cs.uwaterloo.ca/~c2batty/" }
-    - { name: "Vinicius Azevedo" }
+    - { name: "Vinicius Azevedo", url: "https://studios.disneyresearch.com/people/vinicius-da-costa-de-azevedo/" }
   venue: "Eurographics"
   year: 2024
   highlight: "Best Paper Honorable Mention"
@@ -82,11 +83,10 @@
     We propose a hybrid fluid simulation method that uses the impulse formulation
     on particles to improve vorticity preservation.
   links:
-    - { text: "project", url: "https://studios.disneyresearch.com/2024/04/25/the-impulse-particle-in-cell-method/" }
-    - { text: "paper", url: "https://assets.studios.disneyresearch.com/app/uploads/2024/04/The-Impulse-Particle-In-Cell-Method-Paper.pdf" }
+    - { text: "project", url: "https://sergio-sancho.github.io/impulse-particle-in-cell/" }
+    - { text: "paper", url: "https://studios.disneyresearch.com/app/uploads/2024/04/The-Impulse-Particle-In-Cell-Method-Paper.pdf" }
     - { text: "video", url: "https://www.youtube.com/watch?v=cmDSsBZ16MY" }
-  # writeup link hidden until the write-up is finished:
-  # writeup: { slug: ipic-fluid-simulation }
+    - { text: "demo", url: "https://sergio-sancho.github.io/impulse-particle-in-cell/#demo" }
 
 - title: "ANISE: an application to design mechanobiology simulations of planar epithelia"
   image: 2022_anise.jpeg

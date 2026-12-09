@@ -6,7 +6,7 @@ baseurl: ""            # user site -> served at the domain root; must be empty
 markdown: kramdown
 
 # Longer-form write-ups live in their own collection so they get clean,
-# date-free URLs like /projects/ipic-fluid-simulation/.
+# date-free URLs like /projects/<name>/.
 collections:
   projects:
     output: true

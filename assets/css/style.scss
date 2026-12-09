@@ -198,20 +198,6 @@ section { margin-top: 44px; }
 .writeup h2 { margin-top: 36px; }
 .writeup p { margin: 16px 0; }
 
-.sim-container { margin: 28px 0; text-align: center; }
-.sim-container canvas {
-  width: 100%;
-  max-width: 640px;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  border-radius: 12px;
-  border: 1px solid $rule;
-  background: #0b1021;
-  cursor: crosshair;
-  touch-action: none;
-}
-.sim-caption { color: $muted; font-size: 13px; margin-top: 8px; }
-
 // ---- Footer --------------------------------------------------------------
 .site-footer {
   margin-top: 64px;
